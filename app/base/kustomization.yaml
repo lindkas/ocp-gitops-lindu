@@ -1,4 +1,14 @@
 resources:
+# nodejs app
 - deployment.yaml
 - service.yaml
 - route.yaml
+# nginx (reverse proxy ke nodejs)
+- nginx-configmap.yaml
+- nginx-deployment.yaml
+- nginx-service.yaml
+- nginx-route.yaml
+# postgresql database
+- postgresql-secret.yaml
+- postgresql-statefulset.yaml
+- postgresql-service.yaml

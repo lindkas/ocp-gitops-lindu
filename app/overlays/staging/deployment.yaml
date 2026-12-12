@@ -11,4 +11,4 @@ spec:
             - name: APP_ENV
               value: staging
             - name: DB_HOST
-              value: db-staging
+              value: postgresql

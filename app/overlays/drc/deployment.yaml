@@ -11,4 +11,4 @@ spec:
             - name: APP_ENV
               value: drc
             - name: DB_HOST
-              value: db-drc
+              value: postgresql

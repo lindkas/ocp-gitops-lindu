@@ -11,4 +11,4 @@ spec:
             - name: APP_ENV
               value: production
             - name: DB_HOST
-              value: db-production
+              value: postgresql
